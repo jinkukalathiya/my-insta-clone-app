@@ -1,0 +1,86 @@
+*{
+    margin: 0;
+    box-sizing: border-box;
+}
+body{
+    background-color: #121014;
+    color: white;
+}
+header{
+    padding: 24px 12px;
+    height: 100vh;
+    position: fixed;
+}
+ul, ol{
+    padding: 0;
+}
+ul li{
+    list-style: none;
+}
+nav{
+    position: absolute;
+    top: 50%;
+    transform: translateY(-50%);
+}
+.more{
+    position: absolute;
+    bottom: 12px;
+}
+.logo a, nav ul li a, .more a{
+    display: block;
+    padding: 16px 12px;
+    color: white;
+}
+.main-content{
+    margin: 0 auto;
+    width: 1013px;
+}
+.story-feed{
+    width: 100%;
+    max-width: 630px;
+    display: inline-block;
+    margin-right: -4px;
+    vertical-align: top;
+}
+.suggested{
+    width: 383px;
+    padding-left: 64px;
+    display: inline-block;
+    vertical-align: top;
+}
+.stories{
+    padding: 8px 9px;
+
+}
+.story{
+    width: calc((100% - 75px) / 6);
+    display: inline-block;
+    margin-right: -4px;
+    margin-right: 9px;
+}
+.story{
+    text-align: center;
+}
+.story-img{
+    width: 89px;
+    height: 89px;
+    padding: 3px;
+    margin: 0 auto;
+    border: 3px solid transparent;
+    border-radius: 50%;
+    background: linear-gradient(45deg, #feda77, #f58529, #dd2a7b, #8134af) border-area;
+}
+.story-img img{
+    max-width: 100%;
+    border-radius: 50%;
+}
+.story-content{
+    margin: 0 auto;
+    max-width: 64px;
+    word-wrap: break-word;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    display: -webkit-box;
+    -webkit-line-clamp: 1;
+    -webkit-box-orient: vertical;  
+}
